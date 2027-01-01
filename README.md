@@ -65,8 +65,13 @@ npm run dev
 `http://localhost:5000`
 
 ## Screenshots
+ ## Screenshots
 
-Screenshots of the API and testing results will be added here.
+### API Running in Browser
+![API Home](screenshots/API-Webpage.png)
+
+### Project Structure in VS Code
+![Project Structure](screenshots/VS-Code-look.png)
 
 ## Author
 
